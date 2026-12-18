@@ -1,0 +1,14 @@
+Date,Amount,Category,Payment Method,Description
+2026-10-15 00:00:00,200.0,Education,UPI,
+2026-09-29,150.0,Other,Cash,
+2026-10-01,100.0,Food,Cash,
+2026-10-07,100.0,Bills,Debit Card,
+2026-10-02,300.0,Food,UPI,
+2026-10-13,50.0,Travel,Cash,
+2026-10-10,300.0,Shopping,UPI,
+2026-10-11,250.0,Travel,UPI,
+2026-10-08,550.0,Bills,Cash,
+2026-10-16,100.0,Food,Cash,
+2026-10-16,100.0,Food,Cash,TEST-EXPENSE-101.
+2026-10-06,100.0,Healthcare,Cash,dolo 650
+2026-10-06,200.0,Entertainment,Cash,drishyam
